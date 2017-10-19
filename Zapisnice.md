@@ -18,24 +18,24 @@ Zapisnica z komunikacie s timom cez Slack
 
 Zapisuje: Marianna Rachelova 
 
-5.10.2017
++ 5.10.2017
 Spajam sa s timom, kde ich oboznamujem, ze chcem kontaktovat zadavatelku a dalej tim oboznamujem, ze ktory termin by im vyhovoval na stretavanie sa s nasim cviciacim - Andrejom Jursom. Po mailovom kontakte s Andrejom a prekonzultovani s timom, bol termin stretavania schvaleny na piatky o 8:30.
 
-9.10.2017
++ 9.10.2017
 S timom navrhujeme technologie pri tvorbe aplikacie. Tomas navrhuje python, python-flask, django, mySQL,html5,css.
 Milan navrhuje php framework - laravel a bootstrap. Tomas ma pripomienku , ze framework je OK a ak to povoli zadavatelka, tak mozeme framework pouzit. Vyjadruje sa tiez ku skype-callu so zadavatelkou, ktory den by vyhovoval.
 
-12.10.2017
++ 12.10.2017
 Napisala som timu, ze som napisala mail zadavatelke, pretoze viac dni neodpisala odpoved na nas mail. Timu som zadala , ze maju na internete pozriet ako funguju aplikacie podobne tej , ktoru budeme tvorit. Tim som oboznamila, ze som komunikovala s p.Petrovicom ohladom komunikacie so zadavatelkou - o tom, ze sa nam dlhsie neozvala. 
 
-13.10.2017
++ 13.10.2017
 Milan sa vyjadril, ze nemoze prist na stretnutie s nasim cviciacim Andrejom Jursom, ktore sme mali piatok 13.10.2017. Tomas a ja sme sa stretli s Andrejom Jursom.
 
-15.10.2017
++ 15.10.2017
 Kontaktujem nas tim ohladom nasho stretnutia, kde by sme sa dohodli ako si rozdelime ulohy pri tvorbe aplikacie, kto co bude implementovat. Zadavatelka chce od nas pocut nejake navrhy k tvorbe aplikacie.Tomas sa vyjadril k navrhu databazy - kolko tabuliek by sme mohli pouzit. Ja som sa vyjadrila, ze chcem implementovat frontend aplikacie. S Tomasom sme sa rozpravali ohladom frontendu aplikacie. S timom sme sa dohadovali ohladom skype-callu so zadavatelkou. Stretnutie sme dohodli s timom na stvrtok 19.10.2017 medzi 11:30 - 14:00. S timom sme termin schvalili a ja som sa skontaktovala so zadavatelkou a ta nasledne termin a cas tiez schvalila.
 
-16.10.2017
++ 16.10.2017
 Tomas nam pripomina stretnutie na skype so zadavatelkou, ktore sa kona stvrtok 19.10.2017.
 
-19.10.2017
++ 19.10.2017
 S timom sme sa skontaktovali so zadavatelkou prostrednictvom skype a dohodli si dalsie poziadavky na aplikaciu. Stretnutie prebehlo podla ocakavani a osobne stretnutie so zadavatelkou sme si predbezne dohodli na stvrtok 26.10.2017, kde definitivne odsuhlasime navrh a poziadavky. Tomas pridava na slack-u pripojenie na github. 
