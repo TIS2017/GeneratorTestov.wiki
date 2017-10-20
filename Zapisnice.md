@@ -1,8 +1,23 @@
+Zapisnica stretnutia 20.10.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci
+
+Riesili sme:
+
+- uz sa uskutocnila Skype komunikacia so Sikudovou,
+- okrem poziadaviek riesili aj technologie
+
+Dalsi tyzden:
+
+- stretnu sa osobne so Sikudovou vo stvrtok
+
 Zapisnica stretnutia 13.10.2017
 
 Zapisuje: Andrej Jursa
 
-Pritomny: Marianna Rachelova, Tomas Michalik
+Pritomni: Marianna Rachelova, Tomas Michalik
 
 Riesilo sa:
 
