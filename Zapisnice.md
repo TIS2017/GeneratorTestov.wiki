@@ -179,3 +179,11 @@ Co sa riesilo:
 Co bude do buducna:
 
 - spravit katalog poziadaviek :-)
+
+## Zapisnica stretnutia 10.11.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci
+
+- riesime katalog poziadaviek
