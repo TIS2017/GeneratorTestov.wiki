@@ -186,4 +186,10 @@ Zapisuje: Andrej Jursa
 
 Pritomni: vsetci
 
+Co bolo na stretnuti:
+
 - riesime katalog poziadaviek
+
+Co do buduceho tyzdna:
+
+- dokoncit katalog poziadaviek podla pripomienok zo stretnutia
