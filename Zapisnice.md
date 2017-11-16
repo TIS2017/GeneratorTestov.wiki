@@ -193,3 +193,10 @@ Co bolo na stretnuti:
 Co do buduceho tyzdna:
 
 - dokoncit katalog poziadaviek podla pripomienok zo stretnutia
+
+##Zapisnica stretnutia 16.11.2017
+
+Zapisuje: Marianna Rachelova
+
+Co bolo na stretnuti:
+- riesime návrh
