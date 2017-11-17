@@ -1,0 +1,60 @@
+## Zapisnica stretnutia 13.10.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: Marianna Rachelova, Tomas Michalik
+
+Riesilo sa:
+
++ problemy v komunikacii so zadavatelom, moznosti
++ team si pozeral na internete rozne ine generatory testov pre inspiraciu
++ rozpravali sme sa o technologiach, PHP framework Laravel napr.
+
+Do buducna:
+
++ opatovne pokusit sa skontaktovat zadavatelku a zistit informacie o projekte
+
+## Zapisnica stretnutia 20.10.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci
+
+Riesili sme:
+
+- uz sa uskutocnila Skype komunikacia so Sikudovou,
+- okrem poziadaviek riesili aj technologie
+
+Dalsi tyzden:
+
+- stretnu sa osobne so Sikudovou vo stvrtok
+
+## Zapisnica stretnutia 03.11.2017
+
+Zapisnice: Andrej Jursa
+
+Pritomni: Marianna, Milan
+
+Co sa riesilo:
+
+- stretli sa so Sikudovou osobne, prebrali funkcionalitu, design
+- Milan spravil inicialny Laravel projekt, vytvoril strukturu pre katalog poziadaviek + par zakladnych odstavcov
+- s Tomasom Milan navrhoval databazovu struktur, Tomas navrhol prvotnu verziu, je v gite
+
+Co bude do buducna:
+
+- spravit katalog poziadaviek :-)
+
+## Zapisnica stretnutia 10.11.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci
+
+Co bolo na stretnuti:
+
+- riesime katalog poziadaviek
+
+Co do buduceho tyzdna:
+
+- dokoncit katalog poziadaviek podla pripomienok zo stretnutia
