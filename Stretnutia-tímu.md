@@ -154,4 +154,9 @@ Zapisuje: Marianna Rachelova
 
 Co bolo na stretnuti:
 
- - riesime návrh
+ - riesime návrh, rozdelujeme ulohy pri vypracovavani navrhu
+ - riesime katalog poziadaviek, finalizujeme vsetky poziadavky
+
+Do buducna:
+
+ - dokoncit katalog poziadaviek, pokracovat s navrhom
