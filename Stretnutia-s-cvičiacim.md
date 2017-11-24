@@ -58,3 +58,18 @@ Co bolo na stretnuti:
 Co do buduceho tyzdna:
 
 - dokoncit katalog poziadaviek podla pripomienok zo stretnutia
+
+## Zapisnica stretnutia 24.11.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: Milan, Marianna, Tomas
+
+Co sa riesilo:
+
+- katalog poziadaviek
+- navrh projektu - videli sme navrh UI a riesili obsah dokumentu
+
+Co dalsi tyzden:
+
+- dokoncit katalog poziadaviek podla pripomienok
