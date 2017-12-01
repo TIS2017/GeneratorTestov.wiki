@@ -73,3 +73,15 @@ Co sa riesilo:
 Co dalsi tyzden:
 
 - dokoncit katalog poziadaviek podla pripomienok
+
+## Zapisnica stretnutia 01.12.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomny: Tomas
+
+- hovorili sme o stretnuti so Sikudovou
+
+Do buduceho tyzdna:
+
+- dokoncit katalog poziadaviek
