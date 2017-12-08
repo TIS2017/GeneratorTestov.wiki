@@ -95,7 +95,7 @@ Pritomni: vsetci
 Co sa dialo:
 
 - katalog poziadaviek bol schvaleny
-- “vraj” su dokoncene veci na UI (a zadavatelka ich uz videla a schvalila) a nejake UML diagrami
+- “vraj” su dokoncene veci na UI (a zadavatelka ich uz videla a schvalila) a nejake UML diagramy plus databazovy model
 
 Co robit:
 
