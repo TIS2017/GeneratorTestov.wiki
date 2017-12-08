@@ -85,3 +85,19 @@ Pritomny: Tomas
 Do buduceho tyzdna:
 
 - dokoncit katalog poziadaviek
+
+## Zapisnica stretnutia 08.12.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci
+
+Co sa dialo:
+
+- katalog poziadaviek bol schvaleny
+- “vraj” su dokoncene veci na UI (a zadavatelka ich uz videla a schvalila) a nejake UML diagrami
+
+Co robit:
+
+- mergnut katalog poziadaviek do mastra
+- dokoncit do konca tyzdna (pri najlepsom) navrh
