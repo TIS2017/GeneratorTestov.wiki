@@ -101,3 +101,17 @@ Co robit:
 
 - mergnut katalog poziadaviek do mastra
 - dokoncit do konca tyzdna (pri najlepsom) navrh
+
+## Zapisnica stretnutia 15.12.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: Marianna, Tomas
+
+Co sa dialo:
+
+- konzultovali sme navrh a testovacie scenare
+
+Co dalej:
+
+- dokoncit navrh, doplnit par veci do testov, skusit nieco naimplementovat pred sviatkami
