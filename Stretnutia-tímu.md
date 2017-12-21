@@ -134,20 +134,6 @@ Riesili sme:
  - Tomas pozaduje dokument s otazkami, ktory poskytla zadavatelka
  - Posielam Tomasovi vyssie spomenuty dokument
 
-## Zapisnica stretnutia 10.11.2017
-
-Zapisuje: Andrej Jursa
-
-Pritomni: vsetci
-
-Co bolo na stretnuti:
-
- - riesime katalog poziadaviek
-
-Co do buduceho tyzdna:
-
- - dokoncit katalog poziadaviek podla pripomienok zo stretnutia
-
 ## Zapisnica stretnutia 16.11.2017
 
 Zapisuje: Marianna Rachelova
@@ -160,3 +146,19 @@ Co bolo na stretnuti:
 Do buducna:
 
  - dokoncit katalog poziadaviek, pokracovat s navrhom
+
+## Zápisnica stretnutia 21.12.2017
+
+Zapisuje: Milan Cifra
+
+Čo bolo na stretnutí:
+
+ - diskutujeme o návrhu, o UML diagramoch
+ - plánujeme prácu medzi sviatkami
+ - diskutujeme o implementácii, rozvrhujeme si časový plán
+ - Marianna má skoro dokončený HTML/CSS návrh, čoskoro bude dodaný
+
+Do budúcna:
+
+ - konečne dokončiť návrh a testovacie scenáre
+ - začať s implementáciou
